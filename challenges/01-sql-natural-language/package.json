@@ -1,0 +1,10 @@
+{
+  "name": "01-sql-natural-language",
+  "version": "1.0.0",
+  "description": "SQL Natural Language Challenge - Convert natural language to complex SQL",
+  "scripts": {
+    "seed": "psql postgresql://demo:demo123@localhost:5433/claude_demo -f db/schema.sql && psql postgresql://demo:demo123@localhost:5433/claude_demo -f db/seed.sql",
+    "reset": "psql postgresql://demo:demo123@localhost:5433/claude_demo -c 'DROP SCHEMA public CASCADE; CREATE SCHEMA public;' && npm run seed",
+    "connect": "psql postgresql://demo:demo123@localhost:5433/claude_demo"
+  }
+}
